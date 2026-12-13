@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://7gyy4vcvt1xe" path="res://Scripts/Entities/player.gd" id="1_mpuq8"]
 [ext_resource type="Script" uid="uid://dcs2fxi8tw1mr" path="res://Scripts/camera_2d.gd" id="2_122yr"]
+[ext_resource type="Texture2D" uid="uid://4vgl0dgpfyhg" path="res://Screenshot 2026-12-13 202347.png" id="2_apjvr"]
 [ext_resource type="PackedScene" uid="uid://bxnvlnxfsme0x" path="res://Scenes/UI/stat_bar.tscn" id="3_ac6mq"]
 [ext_resource type="Script" uid="uid://0byn1wgl7qgh" path="res://Scripts/health_component.gd" id="4_tnfut"]
 [ext_resource type="AudioStream" uid="uid://bsmvebo3ofo17" path="res://recording-71_BBCIOl0o.mp3" id="5_122yr"]
@@ -109,6 +110,15 @@ grow_horizontal = 2
 grow_vertical = 2
 pivot_offset_ratio = Vector2(0.5, 0.5)
 color = Color(0.57254905, 0.70980394, 0.8627451, 1)
+
+[node name="TextureRect" type="TextureRect" parent="ColorRect" unique_id=439721244]
+layout_mode = 0
+offset_left = 3.0000002
+offset_top = 3.0000002
+offset_right = 784.0
+offset_bottom = 753.0
+scale = Vector2(0.03324754, 0.0352426)
+texture = ExtResource("2_apjvr")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2038033204]
 visible = false
