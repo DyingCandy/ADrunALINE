@@ -79,6 +79,8 @@ script = ExtResource("3_jow17")
 maxHealth = 3.0
 
 [node name="damage area" type="Area2D" parent="." unique_id=9752355]
+position = Vector2(0, 1)
+scale = Vector2(2.4920726, 2.434453)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="damage area" unique_id=2128912277]
 scale = Vector2(1.1, 1.1)

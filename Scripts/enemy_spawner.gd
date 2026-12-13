@@ -1,10 +1,8 @@
-
 extends Node2D
 
 @onready var enemy_scene : PackedScene = preload("res://Scenes/Entiites/enemy.tscn")
 @onready var player: CharacterBody2D = $"../Player"
 @export var explotionScene : PackedScene
-@export var explotionIndicatorScene : PackedScene
 
 @export var min_spawn_radius : float = 200
 @export var max_spawn_radius : float = 500
@@ -25,18 +23,6 @@ func spawn_enemy():
 	add_child(enemy)
 
 func spawn_explotion():
-	var indicator = explotionIndicatorScene.instantiate()
-	indicator.global_position = (player.global_position + player.velocity * 0.5).clamp(Vector2(-930, -640), Vector2(930, 640))
-	indicator.player = player
-	add_child(indicator)
-
-func spawn_explotion_at(pos : Vector2):
-	var explotionInstnace = explotionScene.instantiate()
-	explotionInstnace.global_position = pos
-	explotionInstnace.player = player
-	add_child(explotionInstnace)
-
-func spawn_explotion_directly():
 	var explotionInstnace = explotionScene.instantiate()
 	explotionInstnace.global_position = (player.global_position + player.velocity * 0.5).clamp(Vector2(-930, -640), Vector2(930, 640))
 	explotionInstnace.player = player

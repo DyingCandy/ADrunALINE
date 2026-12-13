@@ -629,24 +629,24 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_rk654")
 }],
-"loop": 0,
+"loop": 1,
 "name": &"default",
 "speed": 60.0
 }]
 
 [node name="explotion" type="Node2D" unique_id=994715986]
 script = ExtResource("1_173eh")
-damageAmount = 1.0
-radius = 70.0
+dammageAmount = 0.5
+radius = 60.0
 
 [node name="explotionTimer" type="Timer" parent="." unique_id=993537022]
-wait_time = 0.009999999999999998
+wait_time = 0.013999999999999999
 one_shot = true
 autostart = true
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1214985653]
-scale = Vector2(0.42, 0.51)
+scale = Vector2(0.20975658, 0.25529674)
 sprite_frames = SubResource("SpriteFrames_g4v7s")
+frame_progress = 0.47621602
 
 [connection signal="timeout" from="explotionTimer" to="." method="_on_explotion_timer_timeout"]
-[connection signal="animation_finished" from="AnimatedSprite2D" to="." method="_on_animated_sprite_2d_animation_finished"]
