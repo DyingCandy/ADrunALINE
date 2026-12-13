@@ -121,9 +121,9 @@ position_smoothing_speed = 10.0
 drag_horizontal_enabled = true
 drag_vertical_enabled = true
 drag_left_margin = 0.54
-drag_top_margin = 0.65
+drag_top_margin = 0.57
 drag_right_margin = 0.69
-drag_bottom_margin = 0.27
+drag_bottom_margin = 0.9
 script = ExtResource("2_122yr")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=769943802]
