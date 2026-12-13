@@ -3,13 +3,15 @@
 [ext_resource type="Script" uid="uid://ok681if8p2o7" path="res://Scripts/Entities/bullet.gd" id="1_j8civ"]
 [ext_resource type="Texture2D" uid="uid://civ65iyape6bi" path="res://bullet.png" id="2_f660n"]
 
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_ij5u2"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tsxsc"]
+size = Vector2(9, 8)
 
-[sub_resource type="CircleShape2D" id="CircleShape2D_phcek"]
-radius = 30.0
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_ij5u2"]
 
 [node name="Bullet" type="RigidBody2D" unique_id=444229061]
 physics_interpolation_mode = 2
+position = Vector2(31, 0)
+scale = Vector2(2.5893807, 2.684581)
 collision_layer = 8
 collision_mask = 5
 gravity_scale = 0.0
@@ -17,26 +19,19 @@ contact_monitor = true
 max_contacts_reported = 1
 script = ExtResource("1_j8civ")
 
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=652417371]
+position = Vector2(-10, 0)
+scale = Vector2(0.8259273, 0.43225113)
+shape = SubResource("RectangleShape2D_tsxsc")
+
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=324636571]
-visible = false
 position = Vector2(-11, 0)
 scale = Vector2(0.010476983, -0.018607935)
 texture = SubResource("CompressedTexture2D_ij5u2")
 
 [node name="Bullet" type="Sprite2D" parent="." unique_id=839737488]
-visible = false
 position = Vector2(-11, 0)
 scale = Vector2(0.047362503, 0.041016843)
 texture = ExtResource("2_f660n")
-
-[node name="Line2D" type="Line2D" parent="." unique_id=1296559450]
-points = PackedVector2Array(0, 0, 0.001, 0)
-closed = true
-width = 40.0
-begin_cap_mode = 2
-end_cap_mode = 2
-
-[node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=1226723510]
-shape = SubResource("CircleShape2D_phcek")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]

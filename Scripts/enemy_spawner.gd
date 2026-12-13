@@ -1,3 +1,4 @@
+
 extends Node2D
 
 @onready var enemy_scene : PackedScene = preload("res://Scenes/Entiites/enemy.tscn")
@@ -32,6 +33,12 @@ func spawn_explotion():
 func spawn_explotion_at(pos : Vector2):
 	var explotionInstnace = explotionScene.instantiate()
 	explotionInstnace.global_position = pos
+	explotionInstnace.player = player
+	add_child(explotionInstnace)
+
+func spawn_explotion_directly():
+	var explotionInstnace = explotionScene.instantiate()
+	explotionInstnace.global_position = (player.global_position + player.velocity * 0.5).clamp(Vector2(-930, -640), Vector2(930, 640))
 	explotionInstnace.player = player
 	add_child(explotionInstnace)
 
